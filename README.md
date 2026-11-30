@@ -1,13 +1,5 @@
-Now we are making a server that waits for requests.(Converting Script-based to real RESTFUL API)
+Task Manager
 
-Postman → Express → Mongoose → MongoDB Atlas → Response
+A simple web app for keeping track of your tasks. Create an account, sign in, and start adding tasks. You can mark tasks as complete or delete them when you’re done.
 
-
-Postman sends the request without needing a frontend
-Express receives it
-Mongoose validates and stores or retrieves data
-MongoDB Atlas keeps the data
-Express sends the response back
-
-
-Client -> Request -> Server -> Response
+Built with Node.js, Express, and MongoDB Atlas.
